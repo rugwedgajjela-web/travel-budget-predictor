@@ -91,7 +91,7 @@ def load_model():
 
 @st.cache_data
 def load_data():
-    return pd.read_csv("dataset/travel_budget_cleaned.csv")
+    return pd.read_csv("travel_budget_cleaned.csv")
 
 
 try:

@@ -86,7 +86,7 @@ hr {
 
 @st.cache_resource
 def load_model():
-    return joblib.load("models/best_model_compressed.pkl")
+    return joblib.load("best_model_compressed.pkl")
 
 
 @st.cache_data
